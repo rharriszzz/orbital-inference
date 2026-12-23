@@ -1,6 +1,6 @@
 # Can cheaper launches make orbital AI competitive?
 
-**1 · Cost per useful hour**  /  [2 · Power and cooling](POWER.md)  /  [3 · Training or inference?](WORKLOADS.md)  /  [Three videos](#three-videos)
+**1 · Cost per useful hour**  /  [2 · Power and cooling](POWER.md)  /  [3 · Training or inference?](WORKLOADS.md)  /  [4 · Space hardware](HARDWARE.md)  /  [Three videos](#three-videos)
 
 Suppose a satellite can run an AI model for five years. It has enough power,
 it can shed the heat, and it can get answers back to customers on time.
@@ -52,6 +52,9 @@ At a steady \$3.50 per hour and \$200/kg launch, the satellite's net present
 value at a 10% discount rate is **+\$472,000** with no losses and
 **−\$215,000** with 6% annual loss. Actual customer prices and flight costs
 remain open questions.
+
+What if the computer itself changes? [Part 4 compares three designs](HARDWARE.md)
+and asks how much speed a more reliable machine can afford to give up.
 
 ## What if the computer is obsolete in three years?
 

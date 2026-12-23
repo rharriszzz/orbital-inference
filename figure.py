@@ -1,9 +1,10 @@
-"""Rebuild all three figures from the models with the standard library."""
+"""Rebuild the article figures from the models with the standard library."""
 
 from math import log10, pi
 from pathlib import Path
 
 from economics import Case, SITES
+from hardware import Design, Study
 from power import Satellite
 from workloads import Training
 
@@ -160,6 +161,59 @@ def bandwidth():
     return finish(parts)
 
 
+def hardware():
+    study = Study()
+    target = study.alternatives()["Standard in orbit"]
+    parts, label, line = canvas(
+        "What can the custom computer cost above the standard one?",
+        "For a 5% slowdown and no permanent losses, the maximum premium to match "
+        "the standard orbital computer rises from $18,242 at 60°C to $106,460 at 80°C.")
+    label(32, 41, "How much extra is the custom computer worth?", navy, 27, True)
+    label(32, 72, "Maximum premium to match a standard computer in orbit losing 3% of capacity each year")
+    label(32, 111, "Custom computer’s annual loss", gray, 17, True)
+    series = [(0, teal, "none"), (.01, "#365ba2", "10 4"), (.03, rust, "4 5")]
+    for i, (loss, color, dash) in enumerate(series):
+        start = 365 + i * 124
+        line(start, 105, start + 41, 105, color, 4, dash)
+        label(start + 52, 111, f"{loss:.0%}", color, 18, True)
+    label(967, 111, "Savings at $2,000/m²", gray, 16, anchor="end")
+
+    def y(dollars):
+        return 271 - dollars / 5000
+
+    for left, temp in ((109, 60), (576, 80)):
+        def x(speed):
+            return left + (speed - .90) * 3700
+
+        label(left + 185, 157, f"{temp}°C radiator", navy, 20, True, "middle")
+        for tick in range(-600, 401, 200):
+            v = y(tick * 1000)
+            line(left, v, left + 370, v, "#879dac" if tick == 0 else "#d1dde4",
+                 1.75 if tick == 0 else 1)
+            amount = f"${abs(tick)}k" if tick else "$0"
+            label(left - 11, v + 6, ("−" if tick < 0 else "") + amount, gray, 16, anchor="end")
+        for percent in (90, 92.5, 95, 97.5, 100):
+            u = x(percent / 100)
+            line(u, 403, u, 410, gray)
+            label(u, 433, f"{percent}%", gray, 16, anchor="middle")
+        for loss, color, dash in series:
+            def ceiling(speed):
+                return study.limits(Design(speed, loss, temp), target)["premium"]
+            line(x(.9), y(ceiling(.9)), x(1), y(ceiling(1)), color, 3.6, dash)
+        example = study.limits(Design(panel_c=temp), target)["premium"]
+        u, v = x(.95), y(example)
+        line(u, v, u, 404, gray, 1.4, "3 4")
+        parts.append(f'<circle cx="{u}" cy="{v:.2f}" r="6.5" fill="{teal}" '
+                     'stroke="#fff" stroke-width="2"/>')
+        label(u - 8, v - 15, f"+${example:,.0f}", teal, 17, True, "end")
+    label(525, 473, "Initial useful throughput relative to the standard computer",
+          navy, 18, True, "middle")
+    label(525, 502, "Prices below a line win. Negative values mean the computer must cost less.",
+          gray, 16, anchor="middle")
+    return finish(parts)
+
+
 if __name__ == "__main__":
-    for name, draw in (("cost", chart), ("sunlight", sunlight), ("bandwidth", bandwidth)):
+    for name, draw in (("cost", chart), ("sunlight", sunlight), ("bandwidth", bandwidth),
+                       ("hardware", hardware)):
         Path(__file__).with_name(name + ".svg").write_text(draw(), encoding="utf-8")

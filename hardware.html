@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which computer would you fly? · Orbital inference</title>
+<style>
+* { box-sizing:border-box }
+:root { color-scheme:light; --ink:#102e45; --teal:#006f70; --gray:#465d70; --rust:#a53b16; --rule:#d0dfe5 }
+body { margin:0; color:var(--ink); background:#f3f7f8; font:16px/1.5 system-ui,sans-serif; font-variant-numeric:tabular-nums }
+main { max-width:1140px; margin:auto; padding:30px 24px 50px }
+header { margin-bottom:20px }
+small { font-size:.78rem; font-weight:750; text-transform:uppercase; letter-spacing:.12em; color:var(--teal) }
+h1,h2,p { margin:0 }
+h1 { font: bold clamp(2rem,4vw,3rem)/1.15 Georgia,serif; letter-spacing:-.03em; margin:6px 0 10px }
+h2 { font-size:1.16rem; margin-bottom:12px }
+p { color:var(--gray) }
+.grid { display:grid; grid-template-columns:minmax(315px, 2fr) minmax(450px, 3fr); gap:18px }
+form,section { padding:22px 24px; background:white; border:1px solid var(--rule); border-radius:12px }
+.controls { display:flex; gap:8px; flex-wrap:wrap; margin-top:16px }
+button { font:600 .91rem system-ui; color:var(--ink); background:white; border:1px solid #95aeb7; border-radius:6px; padding:8px 13px; cursor:pointer }
+button:hover { background:#dfeff0 }
+button:focus-visible,input:focus-visible,summary:focus-visible { outline:3px solid #166caa; outline-offset:3px }
+label { display:flex; justify-content:space-between; align-items:baseline; gap:6px; font-size:.94rem; font-weight:550 }
+output { color:var(--teal); font-weight:750; white-space:nowrap }
+input { accent-color:var(--teal); width:100%; cursor:pointer; height:20px; margin:6px 0 12px }
+.divider { border-top:1px solid var(--rule); padding-top:15px; margin-top:4px }
+.hero { display:flex; flex-wrap:wrap; gap:15px 32px; border-bottom:1px solid var(--rule); padding-bottom:16px; margin-bottom:16px }
+.hero span { display:block; font-size:.83rem; color:var(--gray) }
+.hero strong { font-size:1.6rem; font-weight:700; letter-spacing:-.04em }
+.hero div:first-child strong { color:var(--teal) }
+table { width:100%; border-collapse:collapse; font-size:.91rem }
+th,td { padding:10px 2px; text-align:right; line-height:1.35 }
+th { font-weight:550 }
+thead { font-size:.8rem; color:var(--gray) }
+tbody tr { border-top:1px solid var(--rule) }
+td:first-child,th:first-child { text-align:left }
+.match { color:var(--teal); font-weight:700 }
+.miss { color:var(--rust); font-weight:700 }
+.caption { font-size:.84rem; margin:10px 0 }
+#verdict { background:#e5f4f1; color:var(--ink); padding:14px 16px; border-left:4px solid var(--teal); margin:14px 0; font-size:.97rem }
+details { margin-top:16px; color:var(--gray); font-size:.92rem }
+summary { font-weight:650; cursor:pointer; color:var(--ink) }
+details p { margin-top:10px }
+@media(max-width:850px) {
+  main { padding:18px 12px }
+  .grid { grid-template-columns:1fr }
+  section,form { padding:16px }
+  .hero { gap:8px 18px }
+  table { font-size:.82rem }
+  .hero strong { font-size:1.32rem }
+  label { font-size:.87rem }
+  button { padding:8px }
+}
+</style>
+<main>
+  <header>
+    <small>Orbital inference · Part 4</small>
+    <h1>Which computer would you fly?</h1>
+    <p>Change the custom design and compare the cost of delivering the same work over five years.</p>
+    <div class="controls">
+      <button id="reset">Article example</button>
+      <button id="fast">Faster computer · 98%</button>
+      <button id="split">Cooler memory · 25% of heat</button>
+    </div>
+  </header>
+  <div class="grid">
+    <form id="controls">
+      <h2>Custom computer</h2>
+      <label for="speed">Initial useful throughput <output id="speedOut" for="speed"></output></label>
+      <input id="speed" type="range" min="80" max="110" step=".1" value="95">
+      <label for="premium">Extra cost before cooling savings <output id="premiumOut" for="premium"></output></label>
+      <input id="premium" type="range" min="-500000" max="500000" step="5000" value="100000">
+      <label for="loss">Annual permanent loss <output id="lossOut" for="loss"></output></label>
+      <input id="loss" type="range" min="0" max="8" step=".05" value="0">
+      <label for="temperature">Main radiator temperature <output id="temperatureOut" for="temperature"></output></label>
+      <input id="temperature" type="range" min="60" max="90" step="1" value="80">
+      <label for="cool">Heat kept on a 60°C loop <output id="coolOut" for="cool"></output></label>
+      <input id="cool" type="range" min="0" max="100" value="0">
+      <h2 class="divider">Shared assumptions</h2>
+      <label for="standard">Standard computer’s annual loss <output id="standardOut" for="standard"></output></label>
+      <input id="standard" type="range" min="0" max="8" step=".05" value="3">
+      <label for="saving">Savings per m² removed <output id="savingOut" for="saving"></output></label>
+      <input id="saving" type="range" min="0" max="8000" step="100" value="2000">
+    </form>
+    <section>
+      <h2>Custom design at 175 kW</h2>
+      <div class="hero">
+        <div><span>Cost per useful hour</span><strong id="price"></strong></div>
+        <div><span>Panel area</span><strong id="area"></strong></div>
+        <div><span>Cooling savings</span><strong id="saved"></strong></div>
+      </div>
+      <p id="verdict" role="status"></p>
+      <h2>What would it take to break even?</h2>
+      <table>
+        <thead><tr><th>Alternative</th><th>Cost<br>per hour</th><th>Maximum<br>premium</th><th>Required<br>speed</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <p class="caption">Each row gives two ways for the custom machine to match that alternative.
+      Hold speed fixed to find the maximum premium, or hold the premium fixed to find the required speed.
+      A negative premium means a discount is necessary.</p>
+      <details>
+        <summary>Assumptions and units</summary>
+        <p>These are illustrative designs. A useful hour is the work a standard ground GPU completes
+        in one hour at the same quality and latency. Throughput is relative to a healthy standard system.
+        Loss applies to remaining capacity after each year. All orbital systems share a 10% real discount
+        rate, a five-year life, 72 GPUs and 80% utilization.</p>
+        <p>The standard system costs $6.09 million up front and $35,000 per year. The selectively
+        protected system adds $50,000 and delivers 99% of standard throughput with 1% annual loss.
+        Both have 60°C panels. The Earth cases differ only in the cost of construction for shared
+        or dedicated peak power. All amounts are constant US dollars.</p>
+        <p>Both panel faces emit with 0.90 emissivity. The combined external absorption is 200 W/m².
+        The design rejects 195.96 kW while charging. The budget assumes sufficient generation.
+        Include the cost of extra plumbing and its launch mass in the premium.</p>
+      </details>
+    </section>
+  </div>
+  <noscript>Enable JavaScript to use these local controls.</noscript>
+</main>
+<script>
+// Independent, offline implementation of the article's equations.
+function evaluate({speed, premium, loss, temperature, cool, standard, saving}) {
+  function factor(years, annualLoss = 0) {
+    let total = 0;
+    for (let year = 0; year < years; year++)
+      total += (1 - annualLoss / 100) ** year / 1.1 ** (year + 1);
+    return total;
+  }
+  const annualHours = 72 * 8760 * .8;
+  const base = 6090000 + 35000 * factor(5);
+  const hours = annualHours * speed / 100 * factor(5, loss);
+  const panel = t => 195963.379377995 / (1.8 * 5.670374419e-8 * (t + 273.15) ** 4 - 200);
+  const area = panel(60) * cool / 100 + panel(temperature) * (1 - cool / 100);
+  const saved = (panel(60) - area) * saving;
+  const price = (base + premium - saved) / hours;
+  const earth = kw => (4375000 / factor(5) + kw * 11300 / factor(15)
+                          + 35000 + 175 * 8760 * 1.15 * .07) / annualHours;
+  const rows = [
+    ["Standard in orbit", base / (annualHours * factor(5, standard))],
+    ["Selective protection", (base + 50000) / (.99 * annualHours * factor(5, 1))],
+    ["Earth · 175 kW", earth(175)],
+    ["Earth · 250 kW", earth(250)]
+  ].map(([name, rate]) => ({name, rate, premium: rate * hours - base + saved,
+                             speed: speed * price / rate}));
+  return {area, saved, price, rows};
+}
+const el = id => document.getElementById(id);
+const money = new Intl.NumberFormat("en-US", {style:"currency", currency:"USD", maximumFractionDigits:0});
+const dollars = n => money.format(Math.abs(n) < .5 ? 0 : n);
+const hourly = n => "$" + n.toFixed(4);
+function render() {
+  const input = {};
+  for (const field of document.querySelectorAll("input")) {
+    const k = field.id, n = field.valueAsNumber;
+    input[k] = n;
+    el(k+"Out").value = ["premium","saving"].includes(k) ? dollars(n) :
+                       k === "temperature" ? n + "°C" : n + "%";
+  }
+  const {area, saved, price, rows} = evaluate(input);
+  el("price").textContent = hourly(price);
+  el("area").textContent = area.toFixed(1) + " m²";
+  el("saved").textContent = dollars(saved);
+  const best = Math.min(rows[0].rate, rows[1].rate);
+  const target = rows[0].rate <= rows[1].rate ? "standard" : "selectively protected";
+  const diff = price - best;
+  const comparison = Math.abs(diff) < 1e-10 ? "ties the " + target + " machine" :
+    "costs " + hourly(Math.abs(diff)) + (diff < 0 ? " less" : " more") +
+    " per useful hour than the " + target + " machine";
+  const earth = rows.slice(2).filter(row => price < row.rate).length;
+  el("verdict").textContent = "The custom computer " + comparison + ". " +
+    ["Both ground cases cost the same or less.", "It beats only the 250 kW ground case.", "It beats both ground cases."][earth];
+  el("rows").replaceChildren();
+  for (const row of rows) {
+    const tr = document.createElement("tr");
+    const label = document.createElement("th");
+    label.scope = "row";
+    label.textContent = row.name;
+    tr.append(label);
+    for (const text of [hourly(row.rate), dollars(row.premium), row.speed.toFixed(2) + "%"]) {
+      const cell = document.createElement("td");
+      cell.textContent = text;
+      if (tr.children.length === 2) cell.className = price <= row.rate + 1e-10 ? "match" : "miss";
+      tr.append(cell);
+    }
+    el("rows").append(tr);
+  }
+}
+el("controls").addEventListener("input", render);
+function preset(fast, split) {
+  el("controls").reset();
+  if (fast) el("speed").value = 98;
+  if (split) el("cool").value = 25;
+  render();
+}
+el("reset").onclick = () => preset(false, false);
+el("fast").onclick = () => preset(true, false);
+el("split").onclick = () => preset(false, true);
+render();
+</script>
+</html>

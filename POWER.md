@@ -1,6 +1,6 @@
 # Can a satellite keep a 175 kW computer running?
 
-[1 · Cost per useful hour](README.md)  /  **2 · Power and cooling**  /  [3 · Training or inference?](WORKLOADS.md)
+[1 · Cost per useful hour](README.md)  /  **2 · Power and cooling**  /  [3 · Training or inference?](WORKLOADS.md)  /  [4 · Space hardware](HARDWARE.md)
 
 **Yes, on paper.** A 160 m² panel radiating from both sides at 75°C
 can reject about **208 kW** in the example below. The hottest part of

@@ -1,6 +1,6 @@
 # Would satellites train AI models or answer questions?
 
-[1 · Cost per useful hour](README.md)  /  [2 · Power and cooling](POWER.md)  /  **3 · Training or inference?**
+[1 · Cost per useful hour](README.md)  /  [2 · Power and cooling](POWER.md)  /  **3 · Training or inference?**  /  [4 · Space hardware](HARDWARE.md)
 
 **My first choice would be independent inference jobs.** Each satellite
 holds a trained model and can finish a job by itself. A consumer asking
@@ -157,3 +157,5 @@ python3 -m unittest -v
 ```
 
 </details>
+
+**Next** · [How much worse can a space computer be and still be competitive?](HARDWARE.md)

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
+<title id="title">What can the custom computer cost above the standard one?</title>
+<desc id="desc">For a 5% slowdown and no permanent losses, the maximum premium to match the standard orbital computer rises from $18,242 at 60°C to $106,460 at 80°C.</desc>
+<rect width="1000" height="520" rx="14" fill="#f7fafb"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="32.00" y="41.00" font-size="27" fill="#102e45" font-weight="700" text-anchor="start">How much extra is the custom computer worth?</text>
+<text x="32.00" y="72.00" font-size="17" fill="#465d70" font-weight="400" text-anchor="start">Maximum premium to match a standard computer in orbit losing 3% of capacity each year</text>
+<text x="32.00" y="111.00" font-size="17" fill="#465d70" font-weight="700" text-anchor="start">Custom computer’s annual loss</text>
+<path d="M365.00 105.00 L406.00 105.00" stroke="#006f70" stroke-width="4" stroke-dasharray="none"/>
+<text x="417.00" y="111.00" font-size="18" fill="#006f70" font-weight="700" text-anchor="start">0%</text>
+<path d="M489.00 105.00 L530.00 105.00" stroke="#365ba2" stroke-width="4" stroke-dasharray="10 4"/>
+<text x="541.00" y="111.00" font-size="18" fill="#365ba2" font-weight="700" text-anchor="start">1%</text>
+<path d="M613.00 105.00 L654.00 105.00" stroke="#b2461c" stroke-width="4" stroke-dasharray="4 5"/>
+<text x="665.00" y="111.00" font-size="18" fill="#b2461c" font-weight="700" text-anchor="start">3%</text>
+<text x="967.00" y="111.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="end">Savings at $2,000/m²</text>
+<text x="294.00" y="157.00" font-size="20" fill="#102e45" font-weight="700" text-anchor="middle">60°C radiator</text>
+<path d="M109.00 391.00 L479.00 391.00" stroke="#d1dde4" stroke-width="1" stroke-dasharray="none"/>
+<text x="98.00" y="397.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="end">−$600k</text>
+<path d="M109.00 351.00 L479.00 351.00" stroke="#d1dde4" stroke-width="1" stroke-dasharray="none"/>
+<text x="98.00" y="357.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="end">−$400k</text>
+<path d="M109.00 311.00 L479.00 311.00" stroke="#d1dde4" stroke-width="1" stroke-dasharray="none"/>
+<text x="98.00" y="317.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="end">−$200k</text>
+<path d="M109.00 271.00 L479.00 271.00" stroke="#879dac" stroke-width="1.75" stroke-dasharray="none"/>
+<text x="98.00" y="277.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="end">$0</text>
+<path d="M109.00 231.00 L479.00 231.00" stroke="#d1dde4" stroke-width="1" stroke-dasharray="none"/>
+<text x="98.00" y="237.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="end">$200k</text>
+<path d="M109.00 191.00 L479.00 191.00" stroke="#d1dde4" stroke-width="1" stroke-dasharray="none"/>
+<text x="98.00" y="197.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="end">$400k</text>
+<path d="M109.00 403.00 L109.00 410.00" stroke="#465d70" stroke-width="1" stroke-dasharray="none"/>
+<text x="109.00" y="433.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="middle">90%</text>
+<path d="M201.50 403.00 L201.50 410.00" stroke="#465d70" stroke-width="1" stroke-dasharray="none"/>
+<text x="201.50" y="433.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="middle">92.5%</text>
+<path d="M294.00 403.00 L294.00 410.00" stroke="#465d70" stroke-width="1" stroke-dasharray="none"/>
+<text x="294.00" y="433.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="middle">95%</text>
+<path d="M386.50 403.00 L386.50 410.00" stroke="#465d70" stroke-width="1" stroke-dasharray="none"/>
+<text x="386.50" y="433.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="middle">97.5%</text>
+<path d="M479.00 403.00 L479.00 410.00" stroke="#465d70" stroke-width="1" stroke-dasharray="none"/>
+<text x="479.00" y="433.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="middle">100%</text>
+<path d="M109.00 333.05 L479.00 201.66" stroke="#006f70" stroke-width="3.6" stroke-dasharray="none"/>
+<path d="M109.00 354.25 L479.00 225.22" stroke="#365ba2" stroke-width="3.6" stroke-dasharray="10 4"/>
+<path d="M109.00 395.45 L479.00 271.00" stroke="#b2461c" stroke-width="3.6" stroke-dasharray="4 5"/>
+<path d="M294.00 267.35 L294.00 404.00" stroke="#465d70" stroke-width="1.4" stroke-dasharray="3 4"/>
+<circle cx="293.9999999999998" cy="267.35" r="6.5" fill="#006f70" stroke="#fff" stroke-width="2"/>
+<text x="286.00" y="252.35" font-size="17" fill="#006f70" font-weight="700" text-anchor="end">+$18,242</text>
+<text x="761.00" y="157.00" font-size="20" fill="#102e45" font-weight="700" text-anchor="middle">80°C radiator</text>
+<path d="M576.00 391.00 L946.00 391.00" stroke="#d1dde4" stroke-width="1" stroke-dasharray="none"/>
+<text x="565.00" y="397.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="end">−$600k</text>
+<path d="M576.00 351.00 L946.00 351.00" stroke="#d1dde4" stroke-width="1" stroke-dasharray="none"/>
+<text x="565.00" y="357.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="end">−$400k</text>
+<path d="M576.00 311.00 L946.00 311.00" stroke="#d1dde4" stroke-width="1" stroke-dasharray="none"/>
+<text x="565.00" y="317.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="end">−$200k</text>
+<path d="M576.00 271.00 L946.00 271.00" stroke="#879dac" stroke-width="1.75" stroke-dasharray="none"/>
+<text x="565.00" y="277.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="end">$0</text>
+<path d="M576.00 231.00 L946.00 231.00" stroke="#d1dde4" stroke-width="1" stroke-dasharray="none"/>
+<text x="565.00" y="237.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="end">$200k</text>
+<path d="M576.00 191.00 L946.00 191.00" stroke="#d1dde4" stroke-width="1" stroke-dasharray="none"/>
+<text x="565.00" y="197.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="end">$400k</text>
+<path d="M576.00 403.00 L576.00 410.00" stroke="#465d70" stroke-width="1" stroke-dasharray="none"/>
+<text x="576.00" y="433.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="middle">90%</text>
+<path d="M668.50 403.00 L668.50 410.00" stroke="#465d70" stroke-width="1" stroke-dasharray="none"/>
+<text x="668.50" y="433.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="middle">92.5%</text>
+<path d="M761.00 403.00 L761.00 410.00" stroke="#465d70" stroke-width="1" stroke-dasharray="none"/>
+<text x="761.00" y="433.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="middle">95%</text>
+<path d="M853.50 403.00 L853.50 410.00" stroke="#465d70" stroke-width="1" stroke-dasharray="none"/>
+<text x="853.50" y="433.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="middle">97.5%</text>
+<path d="M946.00 403.00 L946.00 410.00" stroke="#465d70" stroke-width="1" stroke-dasharray="none"/>
+<text x="946.00" y="433.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="middle">100%</text>
+<path d="M576.00 315.40 L946.00 184.01" stroke="#006f70" stroke-width="3.6" stroke-dasharray="none"/>
+<path d="M576.00 336.60 L946.00 207.57" stroke="#365ba2" stroke-width="3.6" stroke-dasharray="10 4"/>
+<path d="M576.00 377.81 L946.00 253.36" stroke="#b2461c" stroke-width="3.6" stroke-dasharray="4 5"/>
+<path d="M761.00 249.71 L761.00 404.00" stroke="#465d70" stroke-width="1.4" stroke-dasharray="3 4"/>
+<circle cx="760.9999999999998" cy="249.71" r="6.5" fill="#006f70" stroke="#fff" stroke-width="2"/>
+<text x="753.00" y="234.71" font-size="17" fill="#006f70" font-weight="700" text-anchor="end">+$106,460</text>
+<text x="525.00" y="473.00" font-size="18" fill="#102e45" font-weight="700" text-anchor="middle">Initial useful throughput relative to the standard computer</text>
+<text x="525.00" y="502.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="middle">Prices below a line win. Negative values mean the computer must cost less.</text>
+</g>
+</svg>
