@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
+<title id="title">Loss of computing capacity and the cost of inference</title>
+<desc id="desc">For a five-year satellite, launch at $100 per kg with 3% annual loss costs about as much per useful hour as $200 per kg with zero loss. Both exceed the reference ground cost.</desc>
+<rect width="1000" height="520" rx="14" fill="#f7fafb"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="36.00" y="43.00" font-size="28" fill="#102e45" font-weight="700" text-anchor="start">What does one useful GPU-hour cost?</text>
+<text x="36.00" y="73.00" font-size="17" fill="#465d70" font-weight="400" text-anchor="start">Five years of service   /   80% utilization   /   3,325 kg delivered to orbit</text>
+<path d="M100.00 412.00 L750.00 412.00" stroke="#cedce2" stroke-width="1" stroke-dasharray="none"/>
+<text x="86.00" y="418.00" font-size="17" fill="#465d70" font-weight="400" text-anchor="end">$3.00</text>
+<path d="M100.00 334.50 L750.00 334.50" stroke="#cedce2" stroke-width="1" stroke-dasharray="none"/>
+<text x="86.00" y="340.50" font-size="17" fill="#465d70" font-weight="400" text-anchor="end">$3.20</text>
+<path d="M100.00 257.00 L750.00 257.00" stroke="#cedce2" stroke-width="1" stroke-dasharray="none"/>
+<text x="86.00" y="263.00" font-size="17" fill="#465d70" font-weight="400" text-anchor="end">$3.40</text>
+<path d="M100.00 179.50 L750.00 179.50" stroke="#cedce2" stroke-width="1" stroke-dasharray="none"/>
+<text x="86.00" y="185.50" font-size="17" fill="#465d70" font-weight="400" text-anchor="end">$3.60</text>
+<path d="M100.00 102.00 L750.00 102.00" stroke="#cedce2" stroke-width="1" stroke-dasharray="none"/>
+<text x="86.00" y="108.00" font-size="17" fill="#465d70" font-weight="400" text-anchor="end">$3.80</text>
+<path d="M100.00 412.00 L100.00 418.00" stroke="#8ba1ae" stroke-width="1" stroke-dasharray="none"/>
+<text x="100.00" y="442.00" font-size="17" fill="#465d70" font-weight="400" text-anchor="middle">0%</text>
+<path d="M181.25 412.00 L181.25 418.00" stroke="#8ba1ae" stroke-width="1" stroke-dasharray="none"/>
+<text x="181.25" y="442.00" font-size="17" fill="#465d70" font-weight="400" text-anchor="middle">1%</text>
+<path d="M262.50 412.00 L262.50 418.00" stroke="#8ba1ae" stroke-width="1" stroke-dasharray="none"/>
+<text x="262.50" y="442.00" font-size="17" fill="#465d70" font-weight="400" text-anchor="middle">2%</text>
+<path d="M343.75 412.00 L343.75 418.00" stroke="#8ba1ae" stroke-width="1" stroke-dasharray="none"/>
+<text x="343.75" y="442.00" font-size="17" fill="#465d70" font-weight="400" text-anchor="middle">3%</text>
+<path d="M425.00 412.00 L425.00 418.00" stroke="#8ba1ae" stroke-width="1" stroke-dasharray="none"/>
+<text x="425.00" y="442.00" font-size="17" fill="#465d70" font-weight="400" text-anchor="middle">4%</text>
+<path d="M506.25 412.00 L506.25 418.00" stroke="#8ba1ae" stroke-width="1" stroke-dasharray="none"/>
+<text x="506.25" y="442.00" font-size="17" fill="#465d70" font-weight="400" text-anchor="middle">5%</text>
+<path d="M587.50 412.00 L587.50 418.00" stroke="#8ba1ae" stroke-width="1" stroke-dasharray="none"/>
+<text x="587.50" y="442.00" font-size="17" fill="#465d70" font-weight="400" text-anchor="middle">6%</text>
+<path d="M668.75 412.00 L668.75 418.00" stroke="#8ba1ae" stroke-width="1" stroke-dasharray="none"/>
+<text x="668.75" y="442.00" font-size="17" fill="#465d70" font-weight="400" text-anchor="middle">7%</text>
+<path d="M750.00 412.00 L750.00 418.00" stroke="#8ba1ae" stroke-width="1" stroke-dasharray="none"/>
+<text x="750.00" y="442.00" font-size="17" fill="#465d70" font-weight="400" text-anchor="middle">8%</text>
+<text x="425.00" y="486.00" font-size="18" fill="#102e45" font-weight="700" text-anchor="middle">Permanent loss of remaining orbital capacity each year</text>
+<path d="M100.00 366.86 L750.00 366.86" stroke="#465d70" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="770.00" y="364.86" font-size="18" fill="#465d70" font-weight="700" text-anchor="start">Earth</text>
+<text x="770.00" y="387.86" font-size="17" fill="#465d70" font-weight="400" text-anchor="start">$3.12 per hour</text>
+<polyline points="100.00,313.85 108.12,311.57 116.25,309.28 124.38,306.99 132.50,304.70 140.62,302.40 148.75,300.09 156.88,297.78 165.00,295.47 173.12,293.16 181.25,290.84 189.38,288.51 197.50,286.19 205.62,283.86 213.75,281.52 221.88,279.18 230.00,276.84 238.12,274.49 246.25,272.14 254.38,269.79 262.50,267.43 270.62,265.06 278.75,262.70 286.88,260.32 295.00,257.95 303.12,255.57 311.25,253.19 319.38,250.80 327.50,248.41 335.62,246.01 343.75,243.61 351.88,241.21 360.00,238.80 368.12,236.39 376.25,233.98 384.38,231.56 392.50,229.13 400.62,226.71 408.75,224.27 416.88,221.84 425.00,219.40 433.12,216.95 441.25,214.51 449.38,212.05 457.50,209.60 465.62,207.14 473.75,204.67 481.88,202.21 490.00,199.73 498.13,197.26 506.25,194.78 514.38,192.29 522.50,189.80 530.62,187.31 538.75,184.81 546.88,182.31 555.00,179.81 563.12,177.30 571.25,174.78 579.38,172.26 587.50,169.74 595.62,167.22 603.75,164.69 611.88,162.15 620.00,159.61 628.12,157.07 636.25,154.52 644.38,151.97 652.50,149.42 660.62,146.86 668.75,144.29 676.88,141.73 685.00,139.16 693.12,136.58 701.25,134.00 709.38,131.41 717.50,128.83 725.62,126.23 733.75,123.64 741.88,121.04 750.00,118.43" fill="none" stroke="#b2461c" stroke-width="4"/>
+<text x="770.00" y="124.43" font-size="18" fill="#b2461c" font-weight="700" text-anchor="start">Launch $200/kg</text>
+<path d="M100.00 313.85 L100.00 412.00" stroke="#b2461c" stroke-width="1.5" stroke-dasharray="4 5"/>
+<circle cx="100.00" cy="313.85" r="7" fill="#b2461c" stroke="#fff" stroke-width="2"/>
+<text x="98.00" y="295.85" font-size="18" fill="#b2461c" font-weight="700" text-anchor="middle">$3.253</text>
+<polyline points="100.00,381.22 108.12,379.05 116.25,376.89 124.38,374.72 132.50,372.55 140.62,370.37 148.75,368.19 156.88,366.00 165.00,363.82 173.12,361.62 181.25,359.43 189.38,357.23 197.50,355.03 205.62,352.82 213.75,350.61 221.88,348.40 230.00,346.18 238.12,343.96 246.25,341.73 254.38,339.50 262.50,337.27 270.62,335.03 278.75,332.79 286.88,330.55 295.00,328.30 303.12,326.05 311.25,323.79 319.38,321.53 327.50,319.27 335.62,317.00 343.75,314.73 351.88,312.45 360.00,310.17 368.12,307.89 376.25,305.61 384.38,303.32 392.50,301.02 400.62,298.72 408.75,296.42 416.88,294.12 425.00,291.81 433.12,289.49 441.25,287.18 449.38,284.86 457.50,282.53 465.62,280.20 473.75,277.87 481.88,275.53 490.00,273.19 498.13,270.85 506.25,268.50 514.38,266.15 522.50,263.79 530.62,261.43 538.75,259.07 546.88,256.70 555.00,254.33 563.12,251.95 571.25,249.57 579.38,247.19 587.50,244.80 595.62,242.41 603.75,240.02 611.88,237.62 620.00,235.22 628.12,232.81 636.25,230.40 644.38,227.98 652.50,225.56 660.62,223.14 668.75,220.72 676.88,218.29 685.00,215.85 693.12,213.41 701.25,210.97 709.38,208.52 717.50,206.07 725.62,203.62 733.75,201.16 741.88,198.70 750.00,196.23" fill="none" stroke="#006f70" stroke-width="4"/>
+<text x="770.00" y="202.23" font-size="18" fill="#006f70" font-weight="700" text-anchor="start">Launch $100/kg</text>
+<path d="M343.75 314.73 L343.75 412.00" stroke="#006f70" stroke-width="1.5" stroke-dasharray="4 5"/>
+<circle cx="343.75" cy="314.73" r="7" fill="#006f70" stroke="#fff" stroke-width="2"/>
+<text x="341.75" y="296.73" font-size="18" fill="#006f70" font-weight="700" text-anchor="middle">$3.251</text>
+</g>
+</svg>
