@@ -1,5 +1,7 @@
 # Can cheaper launches make orbital AI competitive?
 
+**1 · Cost per useful hour**  /  [2 · Power and cooling](POWER.md)  /  [3 · Training or inference?](WORKLOADS.md)  /  [Three videos](#three-videos)
+
 Suppose a satellite can run an AI model for five years. It has enough power,
 it can shed the heat, and it can get answers back to customers on time.
 What would you pay to launch it?
@@ -75,5 +77,28 @@ python3 economics.py --loss 0.06 --price 3.50
 python3 economics.py --years 3 --ground-years 3
 python3 economics.py --help
 ```
+
+## Three videos
+
+These three videos complement [Angela Collier’s critique](https://www.youtube.com/watch?v=fLAlPZsweI4).
+Each offers a claim you can check with the calculators in this series.
+
+1. **Scott Manley · [Is It Really Impossible To Cool A Datacenter In Space?](https://www.youtube.com/watch?v=FlQYU3m1e80) · 24:30.**
+   Start with the [radiator calculation at 2:25](https://www.youtube.com/watch?v=FlQYU3m1e80&t=145s).
+   At [11:15](https://www.youtube.com/watch?v=FlQYU3m1e80&t=675s) Earth adds heat,
+   and at [19:05](https://www.youtube.com/watch?v=FlQYU3m1e80&t=1145s) he asks
+   how to move the heat through a large panel. His 20 kW example gives a
+   useful starting point for [scaling up to 175 kW](POWER.md).
+2. **Philip Johnston, Starcloud · [Why the Cheapest Compute Will Be in Space](https://www.youtube.com/watch?v=94b6i5jI1nE) · 11:51.**
+   Hear the developer's case for a [\$500/kg crossover at 2:25](https://www.youtube.com/watch?v=94b6i5jI1nE&t=145s),
+   a [radiator estimate at 5:20](https://www.youtube.com/watch?v=94b6i5jI1nE&t=320s)
+   and the [intended workload at 9:20](https://www.youtube.com/watch?v=94b6i5jI1nE&t=560s).
+   His comparison starts with the cost of a new terrestrial solar project.
+   The calculator above starts with grid electricity and counts the work sold.
+3. **Madison Malone with Jonny Dyer, Muon Space · [Economics of Space-Based Data Centers Explained](https://www.youtube.com/watch?v=18EdMOJdD7w) · 31:51.**
+   At [15:27](https://www.youtube.com/watch?v=18EdMOJdD7w&t=927s) Dyer compares
+   annual cost per kilowatt. Skip to [29:55](https://www.youtube.com/watch?v=18EdMOJdD7w&t=1795s)
+   for the problem of connecting training machines.
+   [How fast would those links have to be?](WORKLOADS.md)
 
 This independent analysis and its code were developed with AI assistance.
