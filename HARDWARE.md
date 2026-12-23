@@ -166,9 +166,8 @@ would let us put a credible price on protecting it.
 
 ## Try your own assumptions
 
-Open the [interactive comparison](hardware.html). On GitHub, choose
-**Download raw file**, then open the saved HTML file in a browser.
-It works offline. Or use the
+Open the [live calculator](https://rharriszzz.github.io/orbital-inference/hardware.html).
+You can save a copy for offline use from that page. Or use the
 [Python calculator](hardware.py) with no extra packages.
 
 ```sh

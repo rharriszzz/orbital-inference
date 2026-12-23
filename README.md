@@ -2,6 +2,8 @@
 
 **1 · Cost per useful hour**  /  [2 · Power and cooling](POWER.md)  /  [3 · Training or inference?](WORKLOADS.md)  /  [4 · Space hardware](HARDWARE.md)  /  [Three videos](#three-videos)
 
+[Read the series online](https://rharriszzz.github.io/orbital-inference/) · [Open the live calculator](https://rharriszzz.github.io/orbital-inference/hardware.html) · [Build the site](website/README.md)
+
 Suppose a satellite can run an AI model for five years. It has enough power,
 it can shed the heat, and it can get answers back to customers on time.
 What would you pay to launch it?
