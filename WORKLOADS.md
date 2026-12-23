@@ -1,6 +1,6 @@
 # Would satellites train AI models or answer questions?
 
-[1 · Cost per useful hour](README.md)  /  [2 · Power and cooling](POWER.md)  /  **3 · Training or inference?**  /  [4 · Space hardware](HARDWARE.md)
+[1 · Cost per useful hour](README.md)  /  [2 · Power and cooling](POWER.md)  /  **3 · Training or inference?**  /  [4 · Space hardware](HARDWARE.md)  /  [5 · Manufacturing](SCALE.md)  /  [References](REFERENCES.md)
 
 **My first choice would be independent inference jobs.** Each satellite
 holds a trained model and can finish a job by itself. A consumer asking
@@ -35,6 +35,12 @@ The next benchmark is how many answers meet a quality and response-time
 target during a busy hour. For satellite imagery the customer may value
 something else entirely. An early fire alert could be worth paying for
 even if processing each pixel costs more than on Earth.
+
+A conversation may require cached results from an earlier turn.
+[Four network simulations and analyses](REFERENCES.md#serving-conversations)
+show why the small request above can lead to a much larger transfer.
+For a [fire or flood alert](MISSIONS.md), the camera or radar already
+has the raw data in orbit.
 
 ## 2. Generate answers that help train the next model
 
@@ -120,6 +126,12 @@ The strongest test of that choice would compare **cost per accepted answer**
 for customers, **cost per usable example** for a lab, and **total cost to
 reach the same model quality** for training. A demonstration that finishes
 one training run leaves the last question open.
+
+[Small training runs and onboard inference have flown](REFERENCES.md#workloads-in-orbit).
+A CubeSat learned to point itself at the Moon. An ISS experiment completed
+its inference jobs after operators reduced the load. Both show why a
+useful mission can exist at a much smaller scale than the training
+cluster above.
 
 <details>
 <summary>Equations, references and reproducible calculations</summary>

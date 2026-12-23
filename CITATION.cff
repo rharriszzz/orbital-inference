@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite the model for calculations. Individual articles have their own citations on the project website."
+title: "Orbital Inference: Models of cost, power, workloads and spacecraft production"
+type: software
+authors:
+  - family-names: Harris
+    given-names: Richard
+version: "2026.12.22"
+date-released: 2026-12-22
+repository-code: "https://github.com/rharriszzz/orbital-inference"
+url: "https://rharriszzz.github.io/orbital-inference/"

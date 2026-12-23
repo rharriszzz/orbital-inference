@@ -1,6 +1,6 @@
 # How much worse can a space computer be and still be competitive?
 
-[1 · Cost per useful hour](README.md)  /  [2 · Power and cooling](POWER.md)  /  [3 · Training or inference?](WORKLOADS.md)  /  **4 · Space hardware**
+[1 · Cost per useful hour](README.md)  /  [2 · Power and cooling](POWER.md)  /  [3 · Training or inference?](WORKLOADS.md)  /  **4 · Space hardware**  /  [5 · Manufacturing](SCALE.md)  /  [References](REFERENCES.md)
 
 Suppose a computer built for space costs an extra \$100,000. It can run
 hotter, so the spacecraft needs a smaller radiator. It also keeps working
@@ -111,15 +111,27 @@ If the cell *footprint* instead grows by 25%, the same array area holds
 
 Two different effects matter here.
 
-* **Heat.** [Liu and colleagues, section 4.1](https://istc-cc.cmu.edu/publications/papers/2013/dram-retention-time-characterization_isca13.pdf#page=6)
+* **Heat.** [Liu and colleagues, section 4.1](https://people.inf.ethz.ch/omutlu/pub/dram-retention-time-characterization_isca13.pdf#page=6)
   found that a 10°C rise shortened typical retention time by about 39% in
   their DDR3 study. More frequent refresh can consume power and bandwidth.
-  Modern stacked high-bandwidth memory needs its own measurements.
-* **Radiation.** In [Google's proton-beam tests, page 10](https://services.google.com/fh/files/misc/suncatcher_paper.pdf#page=10),
-  high-bandwidth memory was the most sensitive part of the tested
-  accelerator to single-event effects. Some errors stopped tests. Others
-  appeared as mismatched data without an uncorrectable-error flag.
-  Those observations give us no annual rate of permanent capacity loss.
+  [Kwon et al., figures 14–15](https://www.mdpi.com/2079-9292/12/1/32)
+  tested stacked HBM2 directly. Raising the base logic die from 70°C
+  to 80°C shortened the refresh interval at one error threshold by 37%
+  in one pseudo-channel. The researchers deliberately stretched the
+  intervals to expose failures. The application speed penalty is unknown.
+* **Radiation.** In [Google’s revised proton tests](https://doi.org/10.1016/j.joule.2026.102678),
+  high-bandwidth memory was most sensitive to accumulated radiation dose.
+  Processor logic and on-chip SRAM were most sensitive to individual
+  particle strikes. Some strikes silently changed results. Some
+  uncorrectable memory errors halted tests. Neither result gives an
+  annual rate of permanent capacity loss.
+
+**Correction · 22 December 2026.** An earlier version followed the
+[original report, page 10](https://services.google.com/fh/files/misc/suncatcher_paper.pdf#page=10)
+in attributing the greatest single-event sensitivity to high-bandwidth
+memory. The authors [repeated the tests](https://arxiv.org/abs/2511.19468v2).
+[Compare the lab and field evidence](REFERENCES.md#radiation-and-memory).
+The calculator uses hypothetical loss rates throughout.
 
 Suppose memory and other components still need a separate 60°C loop for
 **a quarter of the heat**. The remaining three quarters can use the 80°C
@@ -163,6 +175,11 @@ traffic, restarts, power at the plug and heat delivered to each loop.
 Then track how much capacity actually stays lost after recovery. A beam
 test can identify a vulnerable part. A fleet's operating history is what
 would let us put a credible price on protecting it.
+
+The choice can also turn on how much of the cooling loop shrinks with
+the panel. [A separate calculation](REFERENCES.md#hotter-computers)
+puts the tipping point at \$4,388 saved per square metre for the original
+custom offer versus selective protection.
 
 ## Try your own assumptions
 
@@ -213,3 +230,5 @@ Charge extra shielding, plumbing and their launch mass to the premium.
 Avoid counting recoverable errors again as permanent losses.
 
 </details>
+
+**Next** · [What if we build a million satellites?](SCALE.md)

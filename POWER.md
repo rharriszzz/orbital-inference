@@ -1,6 +1,6 @@
 # Can a satellite keep a 175 kW computer running?
 
-[1 · Cost per useful hour](README.md)  /  **2 · Power and cooling**  /  [3 · Training or inference?](WORKLOADS.md)  /  [4 · Space hardware](HARDWARE.md)
+[1 · Cost per useful hour](README.md)  /  **2 · Power and cooling**  /  [3 · Training or inference?](WORKLOADS.md)  /  [4 · Space hardware](HARDWARE.md)  /  [5 · Manufacturing](SCALE.md)  /  [References](REFERENCES.md)
 
 **Yes, on paper.** A 160 m² panel radiating from both sides at 75°C
 can reject about **208 kW** in the example below. The hottest part of
@@ -61,6 +61,10 @@ that moves heat from cold plates to radiators. Heat has to travel down a
 temperature gradient along that path. A decisive test would measure
 chip temperatures, flow, pump power and the panel temperature distribution
 at full load.
+
+[An engineering study that explicitly counts both faces](REFERENCES.md#hotter-computers)
+helps compare radiator specifications. For a purchasing decision,
+[separate the panel from the pumps and plumbing](REFERENCES.md#power-and-cooling-costs).
 
 ## Why the battery needs a larger array
 
@@ -147,5 +151,9 @@ python3 economics.py --ground-capacity-kw 250
 ```
 
 </details>
+
+What if the satellite also carries an imager? [Compare six observation
+and orbit choices](MISSIONS.md), including the power penalty of moving
+the same computer to a morning pass.
 
 **Next** · [Which AI jobs would actually benefit from orbit?](WORKLOADS.md)

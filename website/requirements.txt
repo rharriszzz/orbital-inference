@@ -1,2 +1,5 @@
 markdown-it-py==4.4.0
 mdurl==0.1.2
+bibtexparser==1.4.3
+pyparsing==3.3.4
+rispy==0.10.0

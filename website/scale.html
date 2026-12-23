@@ -1,0 +1,66 @@
+<section class="lab" id="production" aria-label="Manufacturing calculator" hidden>
+  <div class="lab-title"><h3>Price a production run</h3><button type="button">Reset</button></div>
+  <div class="lab-controls">
+    <label>Identical satellites built
+      <select id="quantity"><option>10000</option><option>13888</option><option>100000</option>
+        <option>250000</option><option>500000</option><option selected>1000000</option></select></label>
+    <label>Initial price holds through
+      <select id="initial"><option>1000</option><option selected>13888</option>
+        <option>100000</option><option>1000000</option></select></label>
+    <label>Saving per doubling <output for="saving"></output>
+      <input id="saving" type="range" min="0" max="40" step=".5" value="10"></label>
+    <label>Other systems <output for="other"></output>
+      <input id="other" type="range" min="0" max="800000" step="10000" value="300000"></label>
+    <label>Launch per kg <output for="delivery"></output>
+      <input id="delivery" type="range" min="0" max="500" step="5" value="200"></label>
+    <label>Ground power reserved
+      <select id="reserved"><option value="175">175 kW · shared</option>
+        <option value="250">250 kW · dedicated</option></select></label>
+  </div>
+  <div class="totals" aria-live="polite">
+    <div>Final build<strong id="end-cost"></strong></div>
+    <div>Average build<strong id="mean-cost"></strong></div>
+    <div>Parity budget<strong id="budget"></strong></div>
+    <div id="comparison"></div>
+  </div>
+  <small>All three build figures exclude the computer and launch. Both hourly rates include the computer. The orbital rate includes launch. Five years, 80% sold and no permanent losses.</small>
+</section>
+<script>
+(() => {
+  const panel = document.getElementById("production");
+  const model = /* MODEL */;
+  const byId = id => document.getElementById(id);
+  const money = n => "$" + Math.round(n).toLocaleString("en-US");
+  for (const item of panel.querySelectorAll("#quantity option, #initial option")) {
+    item.value = item.text;
+    item.text = Number(item.value).toLocaleString("en-US");
+  }
+  function update() {
+    const n = byId("quantity").value, start = byId("initial").value;
+    const saving = +byId("saving").value, other = +byId("other").value;
+    const launch = +byId("delivery").value, ground = model.ground[byId("reserved").value];
+    const [end, mean] = model.runs[n][start][2 * saving];
+    const limit = ground * model.hours - model.fixed - model.mass * launch;
+    const delta = mean + other - limit;
+    panel.querySelector('[for="saving"]').value = saving + "%";
+    panel.querySelector('[for="other"]').value = money(other);
+    panel.querySelector('[for="delivery"]').value = money(launch);
+    byId("end-cost").textContent = money(end + other);
+    byId("mean-cost").textContent = money(mean + other);
+    byId("budget").textContent = money(limit);
+    const orbit = ground + delta / model.hours;
+    byId("comparison").textContent = "The average build is " + money(Math.abs(delta))
+      + (delta > 0 ? " over" : " under") + " budget. Each useful hour costs $"
+      + orbit.toFixed(4) + " in orbit and $" + ground.toFixed(4) + " on Earth.";
+  }
+  panel.querySelector("button").onclick = () => {
+    for (const input of panel.querySelectorAll("input")) input.value = input.defaultValue;
+    for (const field of panel.querySelectorAll("select"))
+      field.selectedIndex = Math.max(0, [...field.options].findIndex(o => o.defaultSelected));
+    update();
+  };
+  panel.addEventListener("input", update);
+  update();
+  panel.hidden = false;
+})();
+</script>

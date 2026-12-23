@@ -104,6 +104,12 @@ python3 figure.py
 python3 -m unittest -v
 ```
 
+## How to check the assumptions
+
+* [The research guide](REFERENCES.md) distinguishes flight data, bench tests and scenarios. [Download the bibliography](references.bib) or [cite the series](REFERENCES.md#how-to-cite-this-work).
+* [Part 5](SCALE.md) replaces the flat build allowance with a manufacturing run. [Check the component prices](check_papers.py) and [compute the run average](manufacturing.py).
+* [Observation missions](MISSIONS.md) extend the eclipse calculation to other orbits. [Open questions](PLANS.md) list measurements that could change the comparison.
+
 ## What would change the answer?
 
 The best comparison would run the same model on the same requests in both

@@ -1,8 +1,10 @@
 # Can cheaper launches make orbital AI competitive?
 
-**1 · Cost per useful hour**  /  [2 · Power and cooling](POWER.md)  /  [3 · Training or inference?](WORKLOADS.md)  /  [4 · Space hardware](HARDWARE.md)  /  [Three videos](#three-videos)
+**1 · Cost per useful hour**  /  [2 · Power and cooling](POWER.md)  /  [3 · Training or inference?](WORKLOADS.md)  /  [4 · Space hardware](HARDWARE.md)  /  [5 · Manufacturing](SCALE.md)  /  [References](REFERENCES.md)
 
-[Read the series online](https://rharriszzz.github.io/orbital-inference/) · [Open the live calculator](https://rharriszzz.github.io/orbital-inference/hardware.html) · [Build the site](website/README.md)
+[Read the series online](https://rharriszzz.github.io/orbital-inference/) · [Open the live calculator](https://rharriszzz.github.io/orbital-inference/hardware.html) · [Three videos](#three-videos) · [Build the site](website/README.md)
+
+[Research guide and citations](REFERENCES.md) · [Observation missions](MISSIONS.md) · [Open questions](PLANS.md)
 
 Suppose a satellite can run an AI model for five years. It has enough power,
 it can shed the heat, and it can get answers back to customers on time.
@@ -33,6 +35,12 @@ flight is how much useful work is lost after the system reroutes jobs
 around failed components.
 
 ![At $200/kg with no losses, an orbital GPU-hour costs $3.253. At $100/kg with 3% annual loss it costs $3.251. Both exceed $3.12 on Earth.](cost.svg)
+
+**Can we build it for \$1.05 million?** That figure is an allowance.
+[Applying one paper’s optimistic component prices](REFERENCES.md#power-and-cooling-costs)
+to a 60°C radiator and a 250 kW array uses \$1.28 million for those systems
+alone. [Part 5](SCALE.md) asks how much the factory would have to save
+as production grows.
 
 ## Which data center on Earth?
 
@@ -67,6 +75,11 @@ both computers to three years. Assume the operator retires the whole
 satellite but reuses the ground facility. Even with no failures, the cost
 at \$200/kg rises to **\$4.92 per hour in orbit** and **\$4.32 on Earth**
 in the 175 kW reference case.
+
+There is also a way to test the claim that promising future orbital
+capacity postpones action on Earth. [Track a specific ground development](REFERENCES.md#public-claims-and-emissions)
+and see whether its power and water commitments actually fall as paying
+customers move to space.
 
 ## Try a different assumption
 

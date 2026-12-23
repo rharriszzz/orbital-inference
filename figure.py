@@ -5,6 +5,7 @@ from pathlib import Path
 
 from economics import Case, SITES
 from hardware import Design, Study
+from manufacturing import Run
 from power import Satellite
 from workloads import Training
 
@@ -213,7 +214,55 @@ def hardware():
     return finish(parts)
 
 
+def scale():
+    """Manufacturing cost per satellite as cumulative production increases."""
+    parts, label, line = canvas(
+        "Cost of the last vehicle and the whole production run",
+        "With 10 percent learning on power and cooling, the last build falls below "
+        "the original allowance. The average remains above it. Both exceed the "
+        "budget for parity with a ground facility that shares peak capacity.")
+    label(37, 44, "The last satellite costs less than the average", navy, 28, True)
+    label(37, 76, "Spacecraft build, excluding computer and launch   /   10% off power and cooling per doubling")
+    left, right, top, bottom = 103, 733, 110, 415
+    run = Run()
+    cap = run.economics()["build_limit"]
+
+    def x(units):
+        return left + (right-left)*log10(units/run.start)/log10(run.ratio)
+
+    def y(price):
+        return top + (bottom-top)*(1_600_000-price)/900_000
+
+    for tick in range(800_000, 1_600_001, 200_000):
+        line(left, y(tick), right, y(tick), "#cedce2")
+        label(left-13, y(tick)+6, f"${tick/1e6:.1f}M", anchor="end")
+    line(left, bottom, right, bottom, "#94adb9")
+    for units in (run.start, 30000, 60000, 125000, 250000, 500000, run.units):
+        u = x(units)
+        line(u, bottom, u, bottom+6, gray)
+        label(u, bottom+29, f"{units:,}", size=16, anchor="middle")
+    label(501, 489, "Cumulative satellites built   /   equal spacing for each doubling",
+          navy, 18, True, "middle")
+    for dollars, name, color, offset in (
+            (Case().build, "Part 1 allowance", gray, 13),
+            (cap, "Ground parity", rust, 0)):
+        v = y(dollars)
+        line(left, v, right, v, color, 2, "7 5")
+        label(right+17, v+6+offset, f"{name}  ${dollars/1e6:.3f}M", color, 16)
+    for mean, color, name, offset in (
+            (False, teal, "Last build", 14), (True, navy, "Run average", -10)):
+        pts = []
+        for i in range(101):
+            units = round(run.start * run.ratio**(i/100))
+            price = Run(units=units).components(mean) + run.other
+            pts.append(f"{x(units):.2f},{y(price):.2f}")
+        parts.append(f'<polyline points="{" ".join(pts)}" fill="none" stroke="{color}" stroke-width="4"/>')
+        parts.append(f'<circle cx="{right}" cy="{y(price):.2f}" r="5" fill="{color}"/>')
+        label(right+17, y(price)+offset, f"{name}  ${price/1e6:.3f}M", color, 17, True)
+    return finish(parts)
+
+
 if __name__ == "__main__":
     for name, draw in (("cost", chart), ("sunlight", sunlight), ("bandwidth", bandwidth),
-                       ("hardware", hardware)):
+                       ("hardware", hardware), ("scale", scale)):
         Path(__file__).with_name(name + ".svg").write_text(draw(), encoding="utf-8")

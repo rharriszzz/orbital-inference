@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
+<title id="title">Cost of the last vehicle and the whole production run</title>
+<desc id="desc">With 10 percent learning on power and cooling, the last build falls below the original allowance. The average remains above it. Both exceed the budget for parity with a ground facility that shares peak capacity.</desc>
+<rect width="1000" height="520" rx="14" fill="#f7fafb"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="37.00" y="44.00" font-size="28" fill="#102e45" font-weight="700" text-anchor="start">The last satellite costs less than the average</text>
+<text x="37.00" y="76.00" font-size="17" fill="#465d70" font-weight="400" text-anchor="start">Spacecraft build, excluding computer and launch   /   10% off power and cooling per doubling</text>
+<path d="M103.00 381.11 L733.00 381.11" stroke="#cedce2" stroke-width="1" stroke-dasharray="none"/>
+<text x="90.00" y="387.11" font-size="17" fill="#465d70" font-weight="400" text-anchor="end">$0.8M</text>
+<path d="M103.00 313.33 L733.00 313.33" stroke="#cedce2" stroke-width="1" stroke-dasharray="none"/>
+<text x="90.00" y="319.33" font-size="17" fill="#465d70" font-weight="400" text-anchor="end">$1.0M</text>
+<path d="M103.00 245.56 L733.00 245.56" stroke="#cedce2" stroke-width="1" stroke-dasharray="none"/>
+<text x="90.00" y="251.56" font-size="17" fill="#465d70" font-weight="400" text-anchor="end">$1.2M</text>
+<path d="M103.00 177.78 L733.00 177.78" stroke="#cedce2" stroke-width="1" stroke-dasharray="none"/>
+<text x="90.00" y="183.78" font-size="17" fill="#465d70" font-weight="400" text-anchor="end">$1.4M</text>
+<path d="M103.00 110.00 L733.00 110.00" stroke="#cedce2" stroke-width="1" stroke-dasharray="none"/>
+<text x="90.00" y="116.00" font-size="17" fill="#465d70" font-weight="400" text-anchor="end">$1.6M</text>
+<path d="M103.00 415.00 L733.00 415.00" stroke="#94adb9" stroke-width="1" stroke-dasharray="none"/>
+<path d="M103.00 415.00 L103.00 421.00" stroke="#465d70" stroke-width="1" stroke-dasharray="none"/>
+<text x="103.00" y="444.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="middle">13,888</text>
+<path d="M216.45 415.00 L216.45 421.00" stroke="#465d70" stroke-width="1" stroke-dasharray="none"/>
+<text x="216.45" y="444.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="middle">30,000</text>
+<path d="M318.56 415.00 L318.56 421.00" stroke="#465d70" stroke-width="1" stroke-dasharray="none"/>
+<text x="318.56" y="444.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="middle">60,000</text>
+<path d="M426.68 415.00 L426.68 421.00" stroke="#465d70" stroke-width="1" stroke-dasharray="none"/>
+<text x="426.68" y="444.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="middle">125,000</text>
+<path d="M528.79 415.00 L528.79 421.00" stroke="#465d70" stroke-width="1" stroke-dasharray="none"/>
+<text x="528.79" y="444.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="middle">250,000</text>
+<path d="M630.89 415.00 L630.89 421.00" stroke="#465d70" stroke-width="1" stroke-dasharray="none"/>
+<text x="630.89" y="444.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="middle">500,000</text>
+<path d="M733.00 415.00 L733.00 421.00" stroke="#465d70" stroke-width="1" stroke-dasharray="none"/>
+<text x="733.00" y="444.00" font-size="16" fill="#465d70" font-weight="400" text-anchor="middle">1,000,000</text>
+<text x="501.00" y="489.00" font-size="18" fill="#102e45" font-weight="700" text-anchor="middle">Cumulative satellites built   /   equal spacing for each doubling</text>
+<path d="M103.00 296.39 L733.00 296.39" stroke="#465d70" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="750.00" y="315.39" font-size="16" fill="#465d70" font-weight="400" text-anchor="start">Part 1 allowance  $1.050M</text>
+<path d="M103.00 385.05 L733.00 385.05" stroke="#b2461c" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="750.00" y="391.05" font-size="16" fill="#b2461c" font-weight="400" text-anchor="start">Ground parity  $0.788M</text>
+<polyline points="103.00,117.31 109.30,120.12 115.60,122.90 121.90,125.68 128.20,128.43 134.50,131.16 140.80,133.88 147.10,136.58 153.40,139.27 159.70,141.93 166.00,144.58 172.30,147.21 178.60,149.82 184.90,152.42 191.20,155.00 197.50,157.56 203.80,160.11 210.10,162.64 216.40,165.15 222.70,167.65 229.00,170.13 235.30,172.60 241.60,175.04 247.90,177.48 254.20,179.89 260.50,182.30 266.80,184.68 273.10,187.05 279.40,189.41 285.70,191.75 292.00,194.07 298.30,196.38 304.60,198.68 310.90,200.96 317.20,203.22 323.50,205.47 329.80,207.71 336.10,209.93 342.40,212.14 348.70,214.33 355.00,216.51 361.30,218.68 367.60,220.83 373.90,222.96 380.20,225.08 386.50,227.19 392.80,229.29 399.10,231.37 405.40,233.44 411.70,235.49 418.00,237.54 424.30,239.56 430.60,241.58 436.90,243.58 443.20,245.57 449.50,247.55 455.80,249.51 462.10,251.46 468.40,253.40 474.70,255.32 481.00,257.24 487.30,259.14 493.60,261.03 499.90,262.90 506.20,264.77 512.50,266.62 518.80,268.46 525.10,270.29 531.40,272.10 537.70,273.91 544.00,275.70 550.30,277.48 556.60,279.25 562.90,281.01 569.20,282.75 575.50,284.49 581.80,286.21 588.10,287.93 594.40,289.63 600.70,291.32 607.00,293.00 613.30,294.67 619.60,296.32 625.90,297.97 632.20,299.61 638.50,301.23 644.80,302.85 651.10,304.46 657.40,306.05 663.70,307.63 670.00,309.21 676.30,310.77 682.60,312.33 688.90,313.87 695.20,315.40 701.50,316.93 707.80,318.44 714.10,319.94 720.40,321.44 726.70,322.92 733.00,324.40" fill="none" stroke="#006f70" stroke-width="4"/>
+<circle cx="733" cy="324.40" r="5" fill="#006f70"/>
+<text x="750.00" y="338.40" font-size="17" fill="#006f70" font-weight="700" text-anchor="start">Last build  $0.967M</text>
+<polyline points="103.00,117.31 109.30,117.37 115.60,117.54 121.90,117.83 128.20,118.21 134.50,118.70 140.80,119.28 147.10,119.95 153.40,120.70 159.70,121.53 166.00,122.44 172.30,123.42 178.60,124.48 184.90,125.59 191.20,126.77 197.50,128.00 203.80,129.30 210.10,130.64 216.40,132.03 222.70,133.47 229.00,134.95 235.30,136.48 241.60,138.04 247.90,139.64 254.20,141.28 260.50,142.95 266.80,144.64 273.10,146.37 279.40,148.12 285.70,149.90 292.00,151.70 298.30,153.52 304.60,155.37 310.90,157.23 317.20,159.11 323.50,161.00 329.80,162.91 336.10,164.83 342.40,166.77 348.70,168.71 355.00,170.67 361.30,172.63 367.60,174.61 373.90,176.59 380.20,178.57 386.50,180.56 392.80,182.56 399.10,184.56 405.40,186.56 411.70,188.57 418.00,190.58 424.30,192.59 430.60,194.60 436.90,196.61 443.20,198.61 449.50,200.62 455.80,202.63 462.10,204.63 468.40,206.63 474.70,208.63 481.00,210.63 487.30,212.62 493.60,214.61 499.90,216.59 506.20,218.57 512.50,220.54 518.80,222.51 525.10,224.47 531.40,226.43 537.70,228.38 544.00,230.32 550.30,232.26 556.60,234.19 562.90,236.11 569.20,238.03 575.50,239.94 581.80,241.84 588.10,243.73 594.40,245.62 600.70,247.50 607.00,249.37 613.30,251.23 619.60,253.08 625.90,254.93 632.20,256.76 638.50,258.59 644.80,260.41 651.10,262.22 657.40,264.02 663.70,265.82 670.00,267.60 676.30,269.38 682.60,271.14 688.90,272.90 695.20,274.65 701.50,276.38 707.80,278.11 714.10,279.83 720.40,281.54 726.70,283.25 733.00,284.94" fill="none" stroke="#102e45" stroke-width="4"/>
+<circle cx="733" cy="284.94" r="5" fill="#102e45"/>
+<text x="750.00" y="274.94" font-size="17" fill="#102e45" font-weight="700" text-anchor="start">Run average  $1.084M</text>
+</g>
+</svg>

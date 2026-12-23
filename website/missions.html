@@ -1,0 +1,46 @@
+<section class="lab" id="mission" aria-label="Observation orbit calculator" hidden>
+  <div class="lab-title"><h3>Change the instrument load</h3><button type="button">Reset</button></div>
+  <div class="lab-controls">
+    <label>Extra load <output for="load"></output>
+      <input id="load" type="range" min="0" max="5" step="0.1" value="1"></label>
+    <label>Sunlit array <output for="array"></output>
+      <input id="array" type="range" min="180" max="350" value="250"></label>
+  </div>
+  <div class="scroll" tabindex="0" role="region" aria-label="Worst orbit results">
+    <table aria-live="polite"><thead><tr><th>Orbit</th><th>Solar<br>kW</th><th>Storage<br>kWh</th><th>Compute<br>kW</th></tr></thead><tbody></tbody></table>
+  </div>
+  <small>Solar and usable storage show what full load needs. Compute shows what the chosen array supports during the worst orbit with enough storage. All orbits carry the same instrument load here.</small>
+</section>
+<script>
+(() => {
+  const panel = document.getElementById("mission");
+  const orbits = /* MODEL */;
+  const load = panel.querySelector("#load"), array = panel.querySelector("#array");
+  const rows = orbits.map(([name, ...data]) => {
+    const row = panel.querySelector("tbody").insertRow();
+    const th = document.createElement("th");
+    th.scope = "row";
+    th.textContent = name;
+    row.append(th);
+    return [data, row.insertCell(), row.insertCell(), row.insertCell()];
+  });
+  function update() {
+    const extra = load.valueAsNumber;
+    panel.querySelector('[for="load"]').value = extra.toFixed(1) + " kW";
+    panel.querySelector('[for="array"]').value = array.value + " kW";
+    for (const [[solar, battery, heatLimit], watts, storage, it] of rows) {
+      watts.textContent = ((190 + extra) * solar).toFixed(1);
+      storage.textContent = ((190 + extra) * battery).toFixed(1);
+      it.textContent = Math.min(175, Math.min(+array.value / solar, heatLimit) - 15 - extra).toFixed(1);
+    }
+  }
+  panel.querySelector("button").onclick = () => {
+    load.value = load.defaultValue;
+    array.value = array.defaultValue;
+    update();
+  };
+  panel.addEventListener("input", update);
+  update();
+  panel.hidden = false;
+})();
+</script>

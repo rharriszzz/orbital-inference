@@ -153,3 +153,44 @@ img { max-width:100%; height:auto; display:block }
   .prose pre { white-space:pre-wrap }
   .prose figure, tr { break-inside:avoid }
 }
+
+.resources { display:flex; flex-wrap:wrap; gap:12px 32px; border-top:1px solid var(--line); padding-top:20px; font-size:16px; font-weight:600 }
+.companion .eyebrow { color:#805014 }
+.reading aside nav { max-height:calc(100vh - 60px); overflow:auto }
+.prose blockquote { border-left:4px solid var(--teal); background:#e0efec; margin:0 0 1.15em; padding:16px 22px }
+.prose blockquote p:last-child { margin-bottom:0 !important }
+.prose details[id] pre { white-space:pre-wrap; overflow-wrap:anywhere }
+.prose details[id] summary { font-size:16px }
+.prose details[id^="ref-"] { margin-bottom:.55em !important }
+.prose details:target { border-color:var(--teal) }
+
+/* In-article comparisons */
+.lab { background:#e0efec; border:1px solid #b8d6d2; border-radius:8px; padding:clamp(15px,3vw,30px); margin:0 0 1.4em; font:16px/1.5 var(--sans); font-variant-numeric:tabular-nums }
+.lab-title { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:22px }
+.lab-title h3 { font:normal 1.8em/1.15 var(--serif); letter-spacing:-.025em; padding:0 }
+.lab button,.lab select { border:1px solid #7a9f9e; background:white; border-radius:4px; padding:7px 10px; font:inherit; color:var(--ink); cursor:pointer }
+.lab button { flex:none; white-space:nowrap }
+.lab button:hover { color:var(--teal); border-color:var(--teal) }
+.lab-controls { display:grid; grid-template-columns:1fr 1fr; gap:14px 28px; margin-bottom:24px }
+.lab label { font-weight:600; font-size:15px; min-width:0 }
+.lab input,.lab select { display:block; accent-color:var(--teal); margin:7px 0 0; width:100%; min-height:32px; cursor:pointer }
+.lab output { float:right; color:var(--teal) }
+.lab small { display:block; font-size:14px; color:#365667 }
+.totals { background:white; border-radius:6px; display:grid; grid-template-columns:repeat(3,1fr); gap:14px; padding:18px; margin-bottom:14px }
+.totals strong { display:block; font-size:clamp(17px,1.9vw,24px); letter-spacing:-.02em }
+#comparison { grid-column:1/-1; border-top:1px solid var(--line); padding-top:14px }
+#mission table { font-size:15px }
+#mission td { text-align:right }
+#mission tbody th { color:var(--ink); background:transparent }
+#mission td:last-child { color:var(--teal); font-weight:700 }
+@media(max-width:620px) {
+  .lab-controls, .totals { grid-template-columns:1fr }
+  .totals strong { display:inline-block }
+  .totals>div:not(:last-child) { display:flex; justify-content:space-between; flex-wrap:wrap }
+  .lab-title h3 { font-size:1.52em }
+  #mission th,#mission td { padding:8px 6px; font-size:13px }
+}
+@media print { .lab { display:none } }
+
+.records { color:var(--muted); font:600 15px/1.5 var(--sans) }
+.records a { padding:5px }
